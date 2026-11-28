@@ -1,0 +1,2 @@
+# RNG-Machine
+Fast RNG
